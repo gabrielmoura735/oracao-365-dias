@@ -1,23 +1,23 @@
 {
   "status": "online",
-  "versao": "v.2026.12.02-15827962",
-  "data_formatada": "02/12/2026",
-  "dia_semana": "Quarta-feira",
-  "dia_do_ano": 336,
+  "versao": "v.2026.12.04-a4cd6d21",
+  "data_formatada": "04/12/2026",
+  "dia_semana": "Sexta-feira",
+  "dia_do_ano": 338,
   "semana_do_ano": 49,
-  "ultima_atualizacao_utc": "2026-12-03T01:34:41.355651+00:00",
+  "ultima_atualizacao_utc": "2026-12-04T03:53:16.444307+00:00",
   "alerta_mentor": {
     "ativo": true,
-    "titulo": "Nova Palavra & Oração Liberadas para Hoje (Quarta-feira)",
-    "mensagem": "O Dia 336/365 e o ciclo da Semana 49 foram atualizados no sistema. Sincronize para ver o direcionamento de hoje!",
+    "titulo": "Nova Palavra & Oração Liberadas para Hoje (Sexta-feira)",
+    "mensagem": "O Dia 338/365 e o ciclo da Semana 49 foram atualizados no sistema. Sincronize para ver o direcionamento de hoje!",
     "tipo": "diario"
   },
   "oracao_do_dia": {
-    "numero_dia": 336,
-    "titulo": "Gratidão e Celebração dos Milagres",
-    "versiculo_chave": "Salmo 103:1-2",
-    "clamor_texto": "Bendize, ó minha alma, ao Senhor, e não te esqueças de nenhum dos Seus benefícios. Agradeço pelas portas abertas e pelos livramentos que nem cheguei a ver.",
-    "decreto_diario": "Eu decreto que no meu Dia 336, a paz de Deus governa meu lar e minhas decisões."
+    "numero_dia": 338,
+    "titulo": "Quebra da Ansiedade & Paz Sobrenatural",
+    "versiculo_chave": "Filipenses 4:6-7",
+    "clamor_texto": "Pai celestial, entrego toda sobrecarga e preocupação nas Tuas mãos. Que a Tua paz, que excede todo entendimento, governe o meu coração ao longo deste dia.",
+    "decreto_diario": "Eu decreto que no meu Dia 338, a paz de Deus governa meu lar e minhas decisões."
   },
   "jejum_da_semana": {
     "numero_semana": 49,
@@ -26,7 +26,7 @@
     "meta_semanal": "Cumprir 3 dias da janela escolhida com hidratação rigorosa e oração ao meio-dia."
   },
   "caderninho_diario": {
-    "dia": 336,
+    "dia": 338,
     "pergunta_reflexao": "Pelo que você é grato a Deus antes mesmo deste dia começar?",
     "motivo_intercessao": "Ore por uma pessoa que te magoou ou por alguém da sua família que precisa de paz.",
     "registro_milagre_sugerido": "Anote qualquer resposta ou livramento observado nas últimas 24 horas."
