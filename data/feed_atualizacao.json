@@ -1,23 +1,23 @@
 {
   "status": "online",
-  "versao": "v.2026.12.07-e02bf0c2",
-  "data_formatada": "07/12/2026",
-  "dia_semana": "Segunda-feira",
-  "dia_do_ano": 341,
+  "versao": "v.2026.12.08-225ca115",
+  "data_formatada": "08/12/2026",
+  "dia_semana": "Terça-feira",
+  "dia_do_ano": 342,
   "semana_do_ano": 50,
-  "ultima_atualizacao_utc": "2026-12-07T12:39:02.581489+00:00",
+  "ultima_atualizacao_utc": "2026-12-08T13:55:20.176795+00:00",
   "alerta_mentor": {
     "ativo": true,
-    "titulo": "Nova Palavra & Oração Liberadas para Hoje (Segunda-feira)",
-    "mensagem": "O Dia 341/365 e o ciclo da Semana 50 foram atualizados no sistema. Sincronize para ver o direcionamento de hoje!",
+    "titulo": "Nova Palavra & Oração Liberadas para Hoje (Terça-feira)",
+    "mensagem": "O Dia 342/365 e o ciclo da Semana 50 foram atualizados no sistema. Sincronize para ver o direcionamento de hoje!",
     "tipo": "diario"
   },
   "oracao_do_dia": {
-    "numero_dia": 341,
-    "titulo": "Domínio Próprio & Disciplina Inabalável",
-    "versiculo_chave": "2 Timóteo 1:7",
-    "clamor_texto": "Deus não me deu espírito de covardia, mas de poder, amor e equilíbrio. Repreendo a procrastinação e consagro meu foco para cumprir minhas metas.",
-    "decreto_diario": "Eu decreto que no meu Dia 341, a paz de Deus governa meu lar e minhas decisões."
+    "numero_dia": 342,
+    "titulo": "Cura das Emoções & Perdão Libertador",
+    "versiculo_chave": "Salmo 147:3",
+    "clamor_texto": "Senhor, sara as feridas secretas e arranca toda raiz de mágoa. Escolho liberar perdão hoje para que a Tua graça flua sem impedimentos em meu caminho.",
+    "decreto_diario": "Eu decreto que no meu Dia 342, a paz de Deus governa meu lar e minhas decisões."
   },
   "jejum_da_semana": {
     "numero_semana": 50,
@@ -26,7 +26,7 @@
     "meta_semanal": "Cumprir 3 dias da janela escolhida com hidratação rigorosa e oração ao meio-dia."
   },
   "caderninho_diario": {
-    "dia": 341,
+    "dia": 342,
     "pergunta_reflexao": "Pelo que você é grato a Deus antes mesmo deste dia começar?",
     "motivo_intercessao": "Ore por uma pessoa que te magoou ou por alguém da sua família que precisa de paz.",
     "registro_milagre_sugerido": "Anote qualquer resposta ou livramento observado nas últimas 24 horas."
