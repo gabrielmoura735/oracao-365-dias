@@ -1,32 +1,32 @@
 {
   "status": "online",
-  "versao": "v.2026.12.31-1209a7c1",
-  "data_formatada": "31/12/2026",
-  "dia_semana": "Quinta-feira",
-  "dia_do_ano": 365,
-  "semana_do_ano": 53,
-  "ultima_atualizacao_utc": "2026-12-31T10:09:46.930550+00:00",
+  "versao": "v.2027.01.01-05e17cc4",
+  "data_formatada": "01/01/2027",
+  "dia_semana": "Sexta-feira",
+  "dia_do_ano": 1,
+  "semana_do_ano": 1,
+  "ultima_atualizacao_utc": "2027-01-01T10:39:56.362728+00:00",
   "alerta_mentor": {
     "ativo": true,
-    "titulo": "Nova Palavra & Oração Liberadas para Hoje (Quinta-feira)",
-    "mensagem": "O Dia 365/365 e o ciclo da Semana 53 foram atualizados no sistema. Sincronize para ver o direcionamento de hoje!",
+    "titulo": "Nova Palavra & Oração Liberadas para Hoje (Sexta-feira)",
+    "mensagem": "O Dia 1/365 e o ciclo da Semana 1 foram atualizados no sistema. Sincronize para ver o direcionamento de hoje!",
     "tipo": "diario"
   },
   "oracao_do_dia": {
-    "numero_dia": 365,
+    "numero_dia": 1,
     "titulo": "Blindagem Espiritual & Proteção Familiar",
     "versiculo_chave": "Salmo 91:1-2",
     "clamor_texto": "Senhor meu Deus, declaro neste dia que a Tua destra segura guarda a minha mente, minha saúde e minha família de todo laço oculto. Nenhum mal nos alcançará.",
-    "decreto_diario": "Eu decreto que no meu Dia 365, a paz de Deus governa meu lar e minhas decisões."
+    "decreto_diario": "Eu decreto que no meu Dia 1, a paz de Deus governa meu lar e minhas decisões."
   },
   "jejum_da_semana": {
-    "numero_semana": 53,
-    "titulo": "Jejum Digital: Silenciamento das Redes",
-    "instrucoes": "Elimine o uso recreativo de redes sociais e notificações até o meio-dia por 7 dias. Dedique as pausas mentais para 3 minutos de intercessão.",
+    "numero_semana": 1,
+    "titulo": "Jejum de Daniel: Purificação & Clareza",
+    "instrucoes": "Abstenha-se de carnes vermelhas, doces e ultraprocessados durante 5 dias. Consuma legumes, frutas e água pura para desinflamar o corpo e afinar o espírito.",
     "meta_semanal": "Cumprir 3 dias da janela escolhida com hidratação rigorosa e oração ao meio-dia."
   },
   "caderninho_diario": {
-    "dia": 365,
+    "dia": 1,
     "pergunta_reflexao": "Pelo que você é grato a Deus antes mesmo deste dia começar?",
     "motivo_intercessao": "Ore por uma pessoa que te magoou ou por alguém da sua família que precisa de paz.",
     "registro_milagre_sugerido": "Anote qualquer resposta ou livramento observado nas últimas 24 horas."
